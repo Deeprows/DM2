@@ -1,0 +1,6 @@
+{
+  "name": "Diaspora Mall",
+  "description": "Shop African. Sell globally. Trade with trust. The premium international marketplace connecting Africa and the global diaspora with verified trust and delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
